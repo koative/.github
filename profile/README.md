@@ -1,6 +1,9 @@
 <a href="https://koative.com">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.jpg" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.jpg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header.jpg" />
+    <source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.avif" />
+    <source type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header.avif" />
     <img src="https://raw.githubusercontent.com/koative/.github/main/assets/header.jpg" alt="koative. Games, software and apps." width="100%" />
   </picture>
 </a>
