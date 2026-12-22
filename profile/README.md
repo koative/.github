@@ -1,13 +1,11 @@
 <a href="https://koative.com">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/koative-header-dark-mobile.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/koative-header-light-mobile.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/koative-header-dark.svg" />
-    <img src="https://raw.githubusercontent.com/koative/.github/main/assets/koative-header-light.svg" alt="koative. We build software products, most of them open source." width="100%" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.jpg" />
+    <img src="https://raw.githubusercontent.com/koative/.github/main/assets/header.jpg" alt="koative. Games, software and apps." width="100%" />
   </picture>
 </a>
 
-koative is an independent software studio, a US company. We also take on a few client projects a year.
+koative makes games, software and mobile apps. These are the products with public source. We also take on a few client projects a year.
 
 | Product | What it is | Links |
 | :-- | :-- | :-- |
@@ -17,4 +15,4 @@ koative is an independent software studio, a US company. We also take on a few c
 | 🖼️ **Rast** | Compress images in the browser and compare every format side by side. | [Website](https://rast.koative.com) · [Source](https://github.com/koative/rast) |
 | 🐹 **hyperliquid-go** | A Go SDK for the Hyperliquid API. | [Website](https://hyperliquid-go.koative.com) · [Source](https://github.com/koative/hyperliquid-go) |
 
-[koative.com](https://koative.com) · [Start a project](https://koative.com/contact/) · [LinkedIn](https://www.linkedin.com/company/75442995/)
+[koative.com](https://koative.com) · [Contact](https://koative.com/contact/) · [LinkedIn](https://www.linkedin.com/company/75442995/)
