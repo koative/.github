@@ -2,7 +2,7 @@
 
 The public profile displayed at **[github.com/koative](https://github.com/koative)** lives in [`profile/README.md`](profile/README.md).
 
-It opens with an animated header carrying the koative logo and the words Games, Software, Apps, then lists the products with public source, each with links to its website and repository, and ends with links to koative.com, the contact page and LinkedIn. There are no external badge services or automated activity feeds.
+It opens with an animated header carrying the koative logo and the words Software, Apps, Games, then lists the products with public source, each with links to its website and repository, and ends with links to koative.com, the contact page and LinkedIn. There are no external badge services or automated activity feeds.
 
 ## Maintaining the profile
 

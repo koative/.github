@@ -1,14 +1,14 @@
 <a href="https://koative.com">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.jpg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header.jpg" />
-    <source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-mobile.avif" />
-    <source type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header.avif" />
-    <img src="https://raw.githubusercontent.com/koative/.github/main/assets/header.jpg" alt="koative. Games, software and apps." width="100%" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-2-mobile.jpg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-2.jpg" />
+    <source media="(max-width: 600px)" type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-2-mobile.avif" />
+    <source type="image/avif" srcset="https://raw.githubusercontent.com/koative/.github/main/assets/header-2.avif" />
+    <img src="https://raw.githubusercontent.com/koative/.github/main/assets/header-2.jpg" alt="koative. Software, apps and games." width="100%" />
   </picture>
 </a>
 
-koative makes games, software and mobile apps. These are the products with public source. We also take on a few client projects a year.
+koative makes software, mobile apps and games. These are the products with public source. We also take on a few client projects a year.
 
 | Product | What it is | Links |
 | :-- | :-- | :-- |
