@@ -12,7 +12,7 @@ koative makes games, software and mobile apps. These are the products with publi
 
 | Product | What it is | Links |
 | :-- | :-- | :-- |
-| 🍎 **OpenMacApps** | An app-store-style catalogue of 1,000+ open-source Mac apps. | [Website](https://openmacapps.com) · [Source](https://github.com/koative/openmacapps) |
+| 🍎 **OpenMacApps** | Open-source Mac apps, and open replacements for the closed ones you use. | [Website](https://openmacapps.com) · [Source](https://github.com/koative/openmacapps) |
 | 🪣 **Bucketdeck** | A native macOS app for Amazon S3 and S3-compatible storage. In beta. | [Website](https://bucketdeck.com) · [Source](https://github.com/koative/bucketdeck) |
 | 💯 **Cento** | 100 complete, multi-page website templates, free to take. | [Website](https://cento.koative.com) · [Source](https://github.com/koative/cento) |
 | 🖼️ **Rast** | Compress images in the browser and compare every format side by side. | [Website](https://rast.koative.com) · [Source](https://github.com/koative/rast) |
