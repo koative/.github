@@ -40,17 +40,9 @@ function wall(size: Size) {
     .join('');
 }
 
-/** The app icon's fan of photos in its bucket, as on bucketdeck.com. */
-const deck = (() => {
-  const cards = ([['arches', -17], ['vases', 17], ['headphones', 0]] as const)
-    .map(([name, turn], i) => `<clipPath id="c${i}"><rect x="347" y="134" width="330" height="560" rx="62"/></clipPath><g transform="rotate(${turn} 512 900)"><image href="${file(`openbucket/docs/demo-assets/studio/aw26-${name}.jpg`)}" x="347" y="134" width="330" height="560" preserveAspectRatio="xMidYMid slice" clip-path="url(#c${i})"/></g>`)
-    .join('');
-  return `<svg class="deck" viewBox="120 90 784 830"><linearGradient id="b" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cfe0ff"/></linearGradient>${cards}<path d="M204 520q0-46 46-46h524q46 0 46 46v64a308 308 0 0 1-616 0Z" fill="url(#b)"/></svg>`;
-})();
-
 const posters: Record<string, (size: Size) => string> = {
   openmacapps: (size) => `${wall(size)}<img class="logo" src="${file('openmacapps/public/brand/lockup-light.svg')}"><h1>Mac apps<br>with nothing<br>to hide</h1>`,
-  bucketdeck: () => `${deck}<div class="logo"><img src="${file('openbucket/brand/mark/bucketdeck-mark-white.svg')}">Bucketdeck</div><h1>See into<br>your<br>buckets.</h1>`,
+  bucketdeck: () => `<img class="bucket" src="${file('openbucket/site/src/assets/set/bucket-lit.webp')}"><div class="logo"><img src="${file('openbucket/brand/mark/bucketdeck-mark-white.svg')}">Bucketdeck</div><h1>See into<br>your<br>buckets.</h1>`,
   crispcompress: () => `<img class="photo" src="${file('rast/public/samples/street-cafe.stareproof.avif')}"><i class="thread"></i><svg class="ring" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M12 0V9"/><circle cx="12" cy="15.5" r="6.3"/></svg><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M0 3.5H24M12 3.5V9"/><circle cx="12" cy="15.5" r="6.3"/></svg>CrispCompress</div><p class="tag"><b>342 KB</b>62% smaller</p><h1><span>The smallest image</span><br><span>that still looks the same.</span></h1>`,
   heedok: () => `<svg class="h" viewBox="0 0 24 24"><path d="M5.5 2.5V21.5 M5.5 12.6C5.5 8.9 8.4 6.8 12 6.8S18.5 8.9 18.5 12.6V21.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="16.9" r="2.6" fill="#9099ff"/></svg><img class="logo" src="${file('heedok/docs/marka/heedok-logo-white.svg')}"><h1>Health monitoring<br>for web products</h1><p class="note">In development</p>`,
 };
@@ -69,7 +61,7 @@ h1{position:absolute;left:20px;bottom:18px;font-size:29px;line-height:.98}
 .openmacapps h1{font-weight:760;font-stretch:112%;letter-spacing:-.035em}
 .bucketdeck{background:#1160ea;color:#fff;font-family:Funnel;font-weight:700}
 .bucketdeck h1{font-weight:800;letter-spacing:-.02em;font-size:32px}
-.deck{position:absolute;width:204px;left:180px;top:12px}
+.bucket{position:absolute;width:232px;left:172px;top:-22px}
 .crispcompress{background:#7a7a7a;color:#f6f6f4;font-family:Archivo;font-stretch:82%}
 .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 .crispcompress .logo{left:0;top:0;height:34px;padding:0 11px 0 20px;background:#0d0d0d;font-size:15px;font-weight:650}
@@ -89,7 +81,7 @@ h1{position:absolute;left:20px;bottom:18px;font-size:29px;line-height:.98}
 .mobile h1,.mobile .tag{display:none}
 .mobile .logo{left:16px;top:auto;bottom:16px;height:20px;font-size:21px}
 .mobile.openmacapps .logo{height:21px}
-.mobile .deck{width:126px;left:41px;top:4px}
+.mobile .bucket{width:170px;left:19px;top:-14px}
 .mobile.crispcompress .logo{left:0;bottom:0;height:44px;padding:0 14px 0 16px;font-size:20px}
 .mobile.crispcompress .logo svg{height:20px}
 .mobile .thread{top:62px}.mobile .ring{left:120px;top:62px;width:34px}
