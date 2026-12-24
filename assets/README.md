@@ -8,11 +8,12 @@ When a header changes, publish it under a new file name and update `profile/READ
 
 ## Product posters
 
-`products/<slug>-wide.webp` and `-mobile.webp` are drawn by `products.ts` from the products' own repositories, checked out beside this one (openmacapps, openbucket, rast, heedok), and OpenMacApps' live `wall.json`:
+`products/<slug>-2.webp` and `-2-mobile.webp` are drawn by `products.ts` from the products' own repositories, checked out beside this one (openmacapps, openbucket, rast, heedok), and OpenMacApps' live `wall.json`:
 
 ```sh
 bun assets/products.ts .qa/products   # PNGs; CHROME=<path> if Chrome is elsewhere
-cwebp -q 88 -m 6 -sharp_yuv .qa/products/<name>.png -o assets/products/<name>.webp
+cwebp -q 88 -m 6 -sharp_yuv .qa/products/<slug>-wide.png -o assets/products/<slug>-2.webp
+cwebp -q 88 -m 6 -sharp_yuv .qa/products/<slug>-mobile.png -o assets/products/<slug>-2-mobile.webp
 ```
 
 The size on the CrispCompress poster is measured: the picture shown is the 342 KB AVIF made from a 910 KB JPG. Heedok's poster uses only its mark and one-liner; its landing page art stays private until it opens.
